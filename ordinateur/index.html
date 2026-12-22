@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installer Kiwi sur un ordinateur Windows ou Linux</title>
+<meta name="description" content="Télécharger Kiwi, lecteur de musique gratuit, sur un ordinateur Windows 10 ou 11, ou sur Linux.">
+<meta name="theme-color" content="#0E0F12">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="../kiwi-logo.svg">
+<link rel="stylesheet" href="../style.css">
+<script src="../main.js" defer></script>
+</head>
+<body class="subpage">
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="wordmark" href="../" aria-label="Kiwi, page d'accueil">kiwi<img class="wordmark-slice" src="../kiwi-logo.svg" alt="" width="12" height="12"></a>
+    <nav class="top-nav" aria-label="Pages">
+      <a href="../android/">Téléphone</a>
+      <a href="../tele/">Télé</a>
+      <a href="../ordinateur/">Ordinateur</a>
+      <a href="../#fonctions">Fonctions</a>
+      <a href="../#questions">Questions</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="../android/" data-download-top>Télécharger</a>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="wrap page-head">
+    <a class="back" href="../#appareils"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>Tous les appareils</a>
+    <h1>Kiwi sur l'ordinateur</h1>
+    <p>Le même Kiwi dans une fenêtre : barre latérale, barre de lecture, raccourcis clavier et touches multimédia. Version d'essai pour Windows et Linux.</p>
+  </div>
+
+  <!-- Sur l'ordinateur -->
+  <section id="windows" class="computer" aria-labelledby="windows-titre">
+    <div class="wrap">
+      <h2 id="windows-titre" class="visually-hidden">Installer Kiwi sur Windows</h2>
+
+      <div class="pc-shots">
+        <div class="laptop"><div class="laptop-screen"><img src="../captures/pc-accueil.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Kiwi sur Windows : l'Accueil, la barre latérale et la barre de lecture"></div></div>
+        <div class="laptop"><div class="laptop-screen"><img src="../captures/pc-explorer.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Kiwi sur Windows : Explorer, avec les nouveautés et les playlists du moment"></div></div>
+      </div>
+
+      <h2 class="section-title pc-install-title">Installer sur Windows</h2>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Télécharger</h3>
+          <p>Un seul fichier : l'installateur <strong>kiwi-windows-setup.exe</strong>, pour Windows 10 et 11 en 64 bits.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Installer</h3>
+          <p>Ouvrez le fichier. Si Windows affiche « Windows a protégé votre ordinateur », choisissez <strong>Informations complémentaires</strong> puis <strong>Exécuter quand même</strong> : l'installateur n'est pas encore signé.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>Écouter</h3>
+          <p>Kiwi apparaît dans le menu Démarrer. La barre d'espace lance et met en pause ; l'égaliseur n'existe pas encore sur ordinateur.</p>
+        </li>
+      </ol>
+
+      <div class="download">
+        <a class="btn btn-primary btn-wide" data-download-windows hidden href="https://github.com/AdamSellin/kiwi-releases/releases/latest/download/kiwi-windows-setup.exe" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+          <span>Télécharger pour Windows</span>
+        </a>
+        <p class="download-status" data-windows-status aria-live="polite">L'installateur Windows sera publié avec une prochaine version.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Linux -->
+  <section id="linux" class="computer" aria-labelledby="linux-titre">
+    <div class="wrap">
+      <h2 id="linux-titre" class="section-title pc-install-title">Installer sur Linux</h2>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Télécharger</h3>
+          <p>Le paquet <strong>.deb</strong> pour Ubuntu 24.04, Debian 13 ou plus récent ; l'archive <strong>.tar.gz</strong> pour les autres distributions récentes. En 64 bits (x86-64).</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Installer</h3>
+          <p>Le paquet : <code>sudo apt install ./kiwi-linux-amd64.deb</code> dans le dossier du fichier. L'archive : extrayez-la, puis lancez <code>./install.sh</code> dans son dossier ; elle a besoin de mpv (libmpv).</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>Écouter</h3>
+          <p>Kiwi apparaît dans le menu des applications. Il ne se met pas encore à jour seul : revenez ici pour les nouvelles versions.</p>
+        </li>
+      </ol>
+
+      <div class="download">
+        <p class="download-status" data-linux-soon>Les fichiers pour Linux seront publiés avec la prochaine version.</p>
+        <a class="download-other" data-download-asset="kiwi-linux-amd64.deb" hidden href="https://github.com/AdamSellin/kiwi-releases/releases/latest/download/kiwi-linux-amd64.deb" rel="noopener"><span>Kiwi pour Ubuntu et Debian, paquet .deb (<span data-size>essai</span>)</span></a>
+        <a class="download-other" data-download-asset="kiwi-linux-x64.tar.gz" hidden href="https://github.com/AdamSellin/kiwi-releases/releases/latest/download/kiwi-linux-x64.tar.gz" rel="noopener"><span>Kiwi pour les autres Linux, archive .tar.gz (<span data-size>essai</span>)</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <a class="wordmark foot-brand" href="../" aria-label="Kiwi, page d'accueil">kiwi<img class="wordmark-slice" src="../kiwi-logo.svg" alt="" width="12" height="12"></a>
+    <ul class="foot-links">
+      <li><a href="../android/">Téléphone</a></li>
+      <li><a href="../tele/">Télé</a></li>
+      <li><a href="../ordinateur/">Ordinateur</a></li>
+      <li><a href="../#fonctions">Fonctions</a></li>
+      <li><a href="../#questions">Questions</a></li>
+      <li><a href="https://github.com/AdamSellin/kiwi-releases/releases" rel="noopener">Toutes les versions</a></li>
+    </ul>
+    <p class="foot-legal">Catalogue fourni par l'API Deezer. Paroles fournies par LRCLIB. Kiwi est un projet personnel, sans but commercial, qui n'est affilié à aucun service de musique ou de vidéo. Il n'héberge aucun fichier audio. Logiciel libre sous licence GPL v3.</p>
+  </div>
+</footer>
+</body>
+</html>
