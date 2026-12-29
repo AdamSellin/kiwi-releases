@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiwi, kostenloser Musikplayer für Android, Android TV, Windows und Linux</title>
+<meta name="description" content="Kiwi ist ein kostenloser Musikplayer für Handy, TV und Computer: ein großer Katalog, ganze Songs, ohne Konto und ohne Werbung. Deine Bibliothek bleibt auf deinem Gerät.">
+<meta name="theme-color" content="#0E0F12">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Kiwi, kostenloser Musikplayer">
+<meta property="og:description" content="Ein großer Katalog, ganze Songs, ohne Konto und ohne Werbung. Auf Handy, TV und Computer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../captures/accueil.webp">
+<link rel="icon" type="image/svg+xml" href="../kiwi-logo.svg">
+<link rel="stylesheet" href="../style.css">
+<script src="../main.js" defer></script>
+<link rel="alternate" hreflang="fr" href="https://adamsellin.github.io/kiwi-releases/">
+<link rel="alternate" hreflang="en" href="https://adamsellin.github.io/kiwi-releases/en/">
+<link rel="alternate" hreflang="es" href="https://adamsellin.github.io/kiwi-releases/es/">
+<link rel="alternate" hreflang="de" href="https://adamsellin.github.io/kiwi-releases/de/">
+</head>
+<body>
+<a class="skip" href="#contenu">Zum Inhalt springen</a>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="wordmark" href="#accueil" aria-label="Kiwi, Startseite">kiwi<img class="wordmark-slice" src="../kiwi-logo.svg" alt="" width="12" height="12"></a>
+    <nav class="top-nav" aria-label="Seiten">
+      <a href="android/">Handy</a>
+      <a href="tele/">TV</a>
+      <a href="ordinateur/">Computer</a>
+      <a href="#fonctions">Funktionen</a>
+      <a href="#questions">Fragen</a>
+    </nav>
+    <details class="lang"><summary aria-label="Sprache: Deutsch">DE</summary><ul><li><a href="../" lang="fr" hreflang="fr">Français</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../de/" lang="de" hreflang="de" aria-current="true">Deutsch</a></li></ul></details>
+    <a class="btn btn-primary btn-small" href="android/" data-download-top>Laden</a>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- Accueil : texte à gauche, ordinateur, télé et téléphone à droite -->
+  <section id="accueil" class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="pill">Kostenlos · Ohne Werbung · Ohne Konto</p>
+        <h1>Alle Musik,<br><span class="accent">sonst nichts.</span></h1>
+        <p class="lead">Kiwi ist ein kostenloser Musikplayer für Handy, TV und Computer: ganze Songs, im Hintergrund und offline.</p>
+        <p class="lead-small">Ein großer Katalog, ein Flow, der nie aufhört, Songtexte samt Übersetzung. Dein Verlauf, deine Playlists und deine Downloads bleiben auf deinem Gerät. Die App selbst gibt es vorerst nur auf Französisch.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="android/" data-download-hero>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            <span data-download-hero-label>Für Android laden</span>
+          </a>
+          <a class="btn btn-ghost" href="#appareils">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+            Andere Geräte
+          </a>
+        </div>
+        <p class="release-line" data-release-line>Android 7.0 oder neuer, Android TV, Windows 10 und 11 und Linux</p>
+      </div>
+      <div class="devices" aria-hidden="true">
+        <div class="laptop"><div class="laptop-screen"><img src="../captures/pc-accueil.webp" width="1280" height="800" alt=""></div></div>
+        <div class="tv-set"><div class="tv-frame"><img src="../captures/tv-accueil.webp" width="960" height="540" alt=""></div></div>
+        <div class="phone"><img src="../captures/accueil.webp" width="540" height="1138" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <aside class="notice" aria-label="Offizielle Quellen">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m9 12 2 2 4-4"/></svg>
+      <div>
+        <p class="notice-title">Nur eine offizielle Quelle</p>
+        <p>Lade Kiwi nur von dieser Website oder von der <a href="https://github.com/AdamSellin/kiwi-releases/releases" rel="noopener">Versionsseite auf GitHub</a>.</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Appareils : bande claire, les quatre écrans sur une étagère -->
+  <section id="appareils" class="family" aria-labelledby="appareils-titre">
+    <div class="wrap">
+      <h2 id="appareils-titre">Dasselbe Kiwi, von der Hosentasche bis ins Wohnzimmer.</h2>
+      <p class="family-lead">Eine Oberfläche für jeden Bildschirm: mit dem Daumen auf dem Handy, mit der Fernbedienung am TV, mit Tastatur und Maus am Computer.</p>
+      <ul class="shelf">
+        <li>
+          <div class="shelf-device" aria-hidden="true"><div class="phone"><img src="../captures/accueil.webp" width="540" height="1138" alt="" loading="lazy" decoding="async"></div></div>
+          <h3>Handy</h3>
+          <p>Handys und Tablets ab Android 7.0. Mit dem Daumen, im Hintergrund und bei gesperrtem Bildschirm.</p>
+          <div class="shelf-choices"><a class="shelf-choice" href="android/">Android</a></div>
+        </li>
+        <li>
+          <div class="shelf-device" aria-hidden="true"><div class="tv-set"><div class="tv-frame"><img src="../captures/tv-accueil.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div></div></div>
+          <h3>TV</h3>
+          <p>Fernseher und Boxen mit Android TV und Google TV. Mit der Fernbedienung und großen Songtexten.</p>
+          <div class="shelf-choices"><a class="shelf-choice" href="tele/">Android TV</a></div>
+        </li>
+        <li>
+          <div class="shelf-device" aria-hidden="true"><div class="laptop"><div class="laptop-screen"><img src="../captures/pc-accueil.webp" width="1280" height="800" alt="" loading="lazy" decoding="async"></div></div></div>
+          <h3>Computer</h3>
+          <p>Kiwi in einem Fenster. Mit Tastatur, Maus und Multimediatasten.</p>
+          <div class="shelf-choices">
+            <a class="shelf-choice" href="ordinateur/">Windows <span class="badge badge-try">Test</span></a>
+            <a class="shelf-choice" href="ordinateur/#linux">Linux <span class="badge badge-try">Test</span></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Fonctions : écrites comme le dos d'une pochette -->
+  <section id="fonctions" class="liner" aria-labelledby="fonctions-titre">
+    <div class="wrap liner-inner">
+      <div>
+        <h2 id="fonctions-titre">Was Kiwi kann</h2>
+        <p class="liner-note">Alles wird auf deinem Gerät berechnet: Dein Geschmack landet auf keinem Server.</p>
+        <div class="shot-pair" aria-hidden="true">
+          <div class="phone"><img src="../captures/flow.webp" width="540" height="1138" alt="" loading="lazy" decoding="async"></div>
+          <div class="phone"><img src="../captures/explorer.webp" width="540" height="1138" alt="" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+      <ol class="tracks">
+        <li><h3>Ein großer Katalog</h3><p>Songs, Künstler, Alben und Playlists. Charts, Neuheiten, Genres, Radios und rund zwanzig Kategorien.</p></li>
+        <li><h3>Ganze Songs</h3><p>Im Hintergrund und bei gesperrtem Bildschirm, mit Steuerung über Kopfhörer und Benachrichtigung.</p></li>
+        <li><h3>Dein endloser Flow</h3><p>Eine Liste, die nie aufhört, nach deinem Geschmack. Stimmungen und Mixe, inspiriert von deinen Lieblingssongs.</p></li>
+        <li><h3>Offline</h3><p>Songs, Alben und Playlists samt Songtexten herunterladen. Zuletzt gehörte Songs bleiben im Cache.</p></li>
+        <li><h3>Songtexte und Übersetzung</h3><p>Synchronisiert und mit einem Tippen übersetzt.</p></li>
+        <li><h3>Klang nach deinem Geschmack</h3><p>Equalizer mit Voreinstellungen (auf Android) und einstellbare Audioqualität.</p></li>
+        <li><h3>Dein Monat in Musik</h3><p>Dein Künstler des Monats, deine meistgehörten Songs und eine Startseite, die deinem Geschmack folgt.</p></li>
+        <li><h3>Immer aktuell</h3><p>Kiwi meldet neue Versionen und installiert sie mit wenigen Klicks.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Engagements -->
+  <section class="trust" aria-label="Versprechen">
+    <div class="wrap trust-inner">
+      <div><h3>Kein Konto, keine Werbung</h3><p>Keine Anmeldung, keine Werbung, keine Käufe. Freie Software unter der GPL-v3-Lizenz.</p></div>
+      <div><h3>Deine Bibliothek bleibt bei dir</h3><p>Spitzname, Playlists und Verlauf bleiben auf dem Gerät. Sichere sie jederzeit in einer Datei.</p></div>
+      <div><h3>Nur eine offizielle Quelle</h3><p>Diese Website und die Versionsseite auf GitHub. Jede Datei wird mit ihrer SHA-256-Prüfsumme veröffentlicht.</p></div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- Questions -->
+  <section id="questions" class="faq" aria-labelledby="questions-titre">
+    <div class="wrap faq-inner">
+      <h2 id="questions-titre" class="section-title">Häufige Fragen</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Ist Kiwi wirklich kostenlos?</summary>
+          <p>Ja. Kein Abo, keine Werbung, keine In-App-Käufe. Kiwi ist ein persönliches, nicht kommerzielles Projekt und freie Software (GPL-v3-Lizenz).</p>
+        </details>
+        <details>
+          <summary>Auf welchen Geräten läuft es, und in welcher Sprache?</summary>
+          <p>Auf Handys und Tablets ab Android 7.0, auf Fernsehern und Boxen mit Android TV und Google TV (siehe <a href="tele/">Kiwi auf dem Fernseher</a>) und als Testversion auf Computern mit Windows 10, Windows 11 und Linux (siehe <a href="ordinateur/">Kiwi auf dem Computer</a>). Es gibt keine Version für iPhone oder Mac. Die Oberfläche der App gibt es vorerst nur auf Französisch.</p>
+        </details>
+        <details>
+          <summary>Wird meine Bibliothek zwischen Geräten übertragen?</summary>
+          <p>Nicht von selbst: Kiwi hat keinen Server, der deine Geräte verbindet. Jedes behält seine eigenen Lieblingssongs, Playlists und seinen Verlauf. Du kannst deine Bibliothek in einer Datei sichern (Paramètres, die Einstellungen) und auf einem anderen Gerät importieren.</p>
+        </details>
+        <details>
+          <summary>Warum zeigt Windows eine Warnung an?</summary>
+          <p>Das Installationsprogramm ist noch nicht mit einem kostenpflichtigen Zertifikat signiert, deshalb kennt Windows es nicht. Jede Datei wird auf der Versionsseite mit ihrer SHA-256-Prüfsumme veröffentlicht, damit du prüfen kannst, dass sie nicht verändert wurde.</p>
+        </details>
+        <details>
+          <summary>Welche Datei nehme ich für den Fernseher?</summary>
+          <p>„Für den Fernseher laden“ passt für fast alle Fernseher, auch ältere. Wenn die Installation fehlschlägt, nimm die größere Universalversion.</p>
+        </details>
+        <details>
+          <summary>Kann ich ohne Internet hören?</summary>
+          <p>Ja: Lade Songs, Alben oder Playlists herunter, sie laufen offline samt Songtexten. Zuletzt gehörte Songs bleiben auch im Cache, falls das Netz schwach ist.</p>
+        </details>
+        <details>
+          <summary>Sammelt Kiwi meine Daten?</summary>
+          <p>Nein. Es gibt weder Konto noch Kiwi-Server: Dein Spitzname, dein Geschmack, deine Playlists und dein Verlauf bleiben auf dem Gerät, und Kiwi sendet sie nirgendwohin. Um zu funktionieren, fragt es öffentliche Dienste ab: deine Suchen und die gehörten Songs beim Katalog und bei der Audioquelle, Songtexte bei LRCLIB und eine Übersetzung bei Google Übersetzer (nur wenn du sie anforderst). Diese Anfragen enthalten weder deinen Namen noch deine Bibliothek. Auf Android kann deine Bibliothek auch von der automatischen Sicherung des Handys kopiert werden, wenn du sie eingeschaltet hast. Du kannst sie auch selbst in einer Datei sichern.</p>
+        </details>
+        <details>
+          <summary>Woher kommt die Musik?</summary>
+          <p>Der Katalog (Songs, Cover, Charts) kommt von der öffentlichen Deezer-API. Kiwi hostet keine Audiodateien: Es spielt bereits öffentliche Inhalte ab. Die Songtexte kommen von LRCLIB, einer freien Datenbank.</p>
+        </details>
+        <details>
+          <summary>Wie bekomme ich neue Versionen?</summary>
+          <p>Kiwi meldet, wenn eine neue Version erscheint, und installiert sie mit wenigen Klicks (Paramètres &gt; Rechercher une mise à jour, also Einstellungen &gt; Nach Updates suchen). Deine Songs und Playlists bleiben erhalten.</p>
+        </details>
+        <details>
+          <summary>Ist diese Website die einzige offizielle Quelle?</summary>
+          <p>Ja, zusammen mit der Versionsseite auf GitHub. Kiwi gibt es weder im Play Store noch im App-Store des Fernsehers noch im Microsoft Store: Eine „Kiwi“-App von anderswo ist nicht unsere.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nouveautés de la dernière version (remplies par main.js) -->
+  <section class="news" aria-labelledby="nouveautes-titre" data-news hidden>
+    <div class="wrap">
+      <div class="panel">
+        <h2 id="nouveautes-titre" class="section-title">Neuigkeiten (auf Französisch) <span class="news-version" data-news-version></span></h2>
+        <ul class="news-list" data-news-list></ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <a class="wordmark foot-brand" href="#accueil" aria-label="Kiwi, Startseite">kiwi<img class="wordmark-slice" src="../kiwi-logo.svg" alt="" width="12" height="12"></a>
+    <ul class="foot-links">
+      <li><a href="android/">Handy</a></li>
+      <li><a href="tele/">TV</a></li>
+      <li><a href="ordinateur/">Computer</a></li>
+      <li><a href="#fonctions">Funktionen</a></li>
+      <li><a href="#questions">Fragen</a></li>
+      <li><a href="https://github.com/AdamSellin/kiwi-releases/releases" rel="noopener">Alle Versionen</a></li>
+    </ul>
+    <p class="foot-legal">Katalog bereitgestellt über die Deezer-API. Songtexte bereitgestellt von LRCLIB. Kiwi ist ein persönliches, nicht kommerzielles Projekt und mit keinem Musik- oder Videodienst verbunden. Es hostet keine Audiodateien. Freie Software unter der GPL-v3-Lizenz.</p>
+  </div>
+</footer>
+
+<!-- Navigation du bas, sur téléphone -->
+<nav class="bottom-nav" aria-label="Seiten">
+  <a href="#accueil" data-nav="accueil"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Start</a>
+  <a href="android/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></svg>Handy</a>
+  <a href="tele/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg>TV</a>
+  <a href="ordinateur/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>Computer</a>
+  <a href="#questions" data-nav="questions"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/></svg>Fragen</a>
+</nav>
+</body>
+</html>
